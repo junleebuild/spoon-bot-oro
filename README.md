@@ -86,9 +86,9 @@
 
 What it does: greets listeners as they join, thanks them for hearts and gifts, keeps a song request list, runs a gift roulette with a prize ledger, and, in the Mac and Windows app, handles sound effects, short voice recordings and background music that dips while you talk.
 
-How to start: open <https://m.casterdesk.com> on your phone, sign in on Spoon's own login page (CasterDesk never stores your Spoon password), then make Mate Auro a manager in your live room.
+How to start: open <https://m.casterdesk.com> on your phone, sign in on Spoon's own login page (CasterDesk never stores your Spoon password), then make Mate Auro a manager in your live room. The app screens are in Korean and Japanese, and English desktop downloads are not open yet.
 
-More: <https://casterdesk.com/en/>
+More: <https://casterdesk.com/en/spoon-bot>
 
 ---
 
