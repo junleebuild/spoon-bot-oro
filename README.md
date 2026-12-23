@@ -1,4 +1,6 @@
-# 스푼 봇 오로 · Spoon配信ボット「オロ」 · Spoon Bot Mate Auro (CasterDesk)
+# 스푼 봇·스푼봇 오로 · Spoon配信ボット「オロ」 · Spoon Bot Mate Auro (CasterDesk)
+
+> 공식 웹 문서(GitHub Pages): <https://junleebuild.github.io/spoon-bot-oro/> · 공식 안내: <https://casterdesk.com/ko/spoon-bot> · 日本語: <https://casterdesk.com/ja/spoon-bot>
 
 [한국어](#한국어) · [日本語](#日本語) · [English](#english)
 
@@ -12,7 +14,7 @@
 
 <img src="images/oro-ko.jpg" width="360" alt="하트를 안고 윙크하는 앵무새 오로와 캐스터데스크 PC 화면">
 
-**스푼 봇 '메이트 오로(캐스터데스크)'는 스푼 공식 API(Spoon Developers API) 기반 웹·모바일·PC 방송용 봇입니다.** 스푼 회사가 만든 봇이 아니라, 스푼이 공개한 공식 API로 연결해 쓰는 외부 도구예요. 주식회사 준리빌드가 만들어요.
+**스푼 봇(스푼봇) '메이트 오로(캐스터데스크)'는 스푼 공식 API(Spoon Developers API) 기반 웹·모바일·PC 스푼라디오 매니저봇입니다.** 스푼 회사가 만든 봇이 아니라, 스푼이 공개한 공식 API로 연결해 쓰는 외부 도구예요. 주식회사 준리빌드가 만들어요.
 
 ### 하는 일
 
